@@ -1,0 +1,124 @@
+signUpScreen = frame {
+  left: 0px,
+  top: 0px,
+  width: 390px,
+  height: 844px,
+  layout: {stack: {direction: .column, align-items: .stretch, item-gap: 24px}},
+  fill: .white,
+  padding: [64px, 24px, 32px],
+  children: [heading, form, signUpButton, loginRow],
+
+  heading = frame {
+    layout: {stack: {direction: .column, item-gap: 8px}},
+    children: headingTitle,
+
+    headingTitle = text {
+      fill: rgb(6.2745%, 9.4118%, 15.6863%),
+      contents: "Create your account",
+      font-size: 28
+    }
+  }
+
+  form = frame {
+    layout: {stack: {direction: .column, align-items: .stretch, item-gap: 16px}},
+    children: [emailField, passwordField],
+
+    emailField = frame {
+      layout: {
+        stack: {direction: .column, align-items: .stretch, item-gap: 6px}
+      },
+      children: [emailLabel, emailInput],
+
+      emailLabel = text {
+        fill: rgb(20.3922%, 25.098%, 32.9412%),
+        contents: "Email",
+        font-size: 14
+      }
+
+      emailInput = frame {
+        height: 48px,
+        layout: {stack: {align-items: .center}},
+        fill: .white,
+        border: rgb(81.5686%, 83.5294%, 86.6667%),
+        corner-radius: 8px,
+        padding: [0px, 14px],
+        children: emailHint,
+
+        emailHint = text {
+          fill: rgb(59.6078%, 63.5294%, 70.1961%),
+          contents: "you@company.com",
+          font-size: 16
+        }
+      }
+    }
+
+    passwordField = frame {
+      layout: {
+        stack: {direction: .column, align-items: .stretch, item-gap: 6px}
+      },
+      children: [passwordLabel, passwordInput, passwordRule],
+
+      passwordLabel = text {
+        fill: rgb(20.3922%, 25.098%, 32.9412%),
+        contents: "Password",
+        font-size: 14
+      }
+
+      passwordInput = frame {
+        height: 48px,
+        layout: {stack: {align-items: .center}},
+        fill: .white,
+        border: rgb(81.5686%, 83.5294%, 86.6667%),
+        corner-radius: 8px,
+        padding: [0px, 14px],
+        children: passwordHint,
+
+        passwordHint = text {
+          fill: rgb(59.6078%, 63.5294%, 70.1961%),
+          contents: "At least 8 characters",
+          font-size: 16
+        }
+      }
+
+      passwordRule = text {
+        width: 100%,
+        fill: rgb(40%, 43.9216%, 52.1569%),
+        contents: "Use 8 or more characters with a mix of letters and numbers.",
+        font-size: 12
+      }
+    }
+  }
+
+  signUpButton = frame {
+    height: 48px,
+    layout: {stack: {justify-content: .center, align-items: .center}},
+    fill: rgb(36.0784%, 49.8039%, 100%),
+    corner-radius: 8px,
+    children: signUpLabel,
+
+    signUpLabel = text {
+      fill: .white,
+      contents: "Create account",
+      font-size: 16
+    }
+  }
+
+  loginRow = frame {
+    layout: {
+      stack: {justify-content: .center, align-items: .center, item-gap: 4px}
+    },
+    children: [loginPrompt, loginLink],
+
+    loginPrompt = text {
+      fill: rgb(40%, 43.9216%, 52.1569%),
+      contents: "Already have an account?",
+      font-size: 14
+    }
+
+    loginLink = text {
+      fill: rgb(36.0784%, 49.8039%, 100%),
+      contents: "Log in",
+      font-size: 14
+    }
+  }
+}
