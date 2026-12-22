@@ -1,0 +1,19 @@
+export primary = tokens {
+  white: .white,
+  black: .black,
+  canvas: rgb(96.4646%, 96.4646%, 96.4646%)
+}
+
+export ui = tokens {
+  ink: rgb(5.8824%, 9.0196%, 16.4706%),
+  ink-muted: rgb(27.8431%, 33.3333%, 41.1765%),
+  ink-subtle: rgb(39.2157%, 45.4902%, 54.5098%),
+  surface: .white,
+  surface-muted: rgb(94.5098%, 96.0784%, 97.6471%),
+  border: rgb(79.6078%, 83.5294%, 88.2353%),
+  border-subtle: rgb(88.6274%, 90.9804%, 94.1176%),
+  accent: rgb(30.9804%, 27.451%, 89.8039%),
+  accent-ink: .white,
+  accent-soft: rgb(93.3333%, 94.902%, 100%),
+  danger: rgb(86.2745%, 14.902%, 14.902%)
+}

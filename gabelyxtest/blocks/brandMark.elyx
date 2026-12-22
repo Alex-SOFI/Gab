@@ -1,0 +1,21 @@
+import "tokens/colors.elyx" as colors
+import "tokens/sizes.elyx" as sizes
+import "tokens/typography.elyx" as typography
+
+// Square app mark used at the top of an auth screen.
+export brandMark = frame {
+  left: 0px,
+  top: 0px,
+  width: 40px,
+  height: 40px,
+  layout: {stack: {justify-content: .center, align-items: .center}},
+  fill: colors.ui.accent,
+  corner-radius: sizes.size.radius-m,
+  children: brandMarkLetter,
+
+  brandMarkLetter = text {
+    fill: colors.ui.accent-ink,
+    contents: "E",
+    font-size: typography.typography.display
+  }
+}

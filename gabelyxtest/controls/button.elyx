@@ -1,0 +1,39 @@
+import "tokens/colors.elyx" as colors
+import "tokens/sizes.elyx" as sizes
+import "tokens/typography.elyx" as typography
+
+// Full-width action button. Primary is filled with the accent; secondary is outlined.
+export primaryButton = frame {
+  left: 0px,
+  top: 0px,
+  height: sizes.size.control-height,
+  layout: {stack: {justify-content: .center, align-items: .center}},
+  fill: colors.ui.accent,
+  corner-radius: sizes.size.radius-m,
+  padding: [0px, sizes.size.space-l],
+  children: primaryButtonLabel,
+
+  primaryButtonLabel = text {
+    fill: colors.ui.accent-ink,
+    contents: "Continue",
+    font-size: typography.typography.label
+  }
+}
+
+export secondaryButton = frame {
+  left: 192px,
+  top: 0px,
+  height: sizes.size.control-height,
+  layout: {stack: {justify-content: .center, align-items: .center}},
+  fill: colors.ui.surface,
+  border: colors.ui.border,
+  corner-radius: sizes.size.radius-m,
+  padding: [0px, sizes.size.space-l],
+  children: secondaryButtonLabel,
+
+  secondaryButtonLabel = text {
+    fill: colors.ui.ink,
+    contents: "Continue",
+    font-size: typography.typography.label
+  }
+}

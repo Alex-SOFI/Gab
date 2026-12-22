@@ -1,0 +1,33 @@
+import "tokens/colors.elyx" as colors
+import "tokens/sizes.elyx" as sizes
+import "tokens/typography.elyx" as typography
+
+// Horizontal rule with a centered label, such as "or".
+export labeledDivider = frame {
+  left: 0px,
+  top: 0px,
+  layout: {
+    grid: {
+      columns: [1fr, .auto, 1fr],
+      column-gap: sizes.size.space-m,
+      align-items: .center
+    }
+  },
+  children: [dividerStartLine, dividerLabel, dividerEndLine],
+
+  dividerStartLine = frame {
+    height: 1px,
+    fill: colors.ui.border-subtle
+  }
+
+  dividerLabel = text {
+    fill: colors.ui.ink-subtle,
+    contents: "or",
+    font-size: typography.typography.caption
+  }
+
+  dividerEndLine = frame {
+    height: 1px,
+    fill: colors.ui.border-subtle
+  }
+}

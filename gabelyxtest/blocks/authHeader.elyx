@@ -1,0 +1,33 @@
+import "tokens/colors.elyx" as colors
+import "tokens/sizes.elyx" as sizes
+import "tokens/typography.elyx" as typography
+import "blocks/brandMark.elyx" as marks
+
+// Top block of an authentication screen: app mark, headline, and supporting line.
+export authHeader = frame {
+  left: 0px,
+  top: 0px,
+  layout: {
+    stack: {
+      direction: .column,
+      align-items: .stretch,
+      item-gap: sizes.size.space-l
+    }
+  },
+  children: [headerBrand, headerTitle, headerSubtitle],
+
+  headerBrand = frame : marks.brandMark {}
+
+  headerTitle = text {
+    fill: colors.ui.ink,
+    contents: "Create your account",
+    font-size: typography.typography.display
+  }
+
+  headerSubtitle = text {
+    width: 100%,
+    fill: colors.ui.ink-muted,
+    contents: "Plan your week in under two minutes. No credit card needed.",
+    font-size: typography.typography.body
+  }
+}
