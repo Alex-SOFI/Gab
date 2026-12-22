@@ -1,6 +1,0 @@
-export typography = tokens {
-  display: 28,
-  body: 16,
-  label: 14,
-  caption: 13
-}
